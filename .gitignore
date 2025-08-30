@@ -1,0 +1,15 @@
+/.idea/
+/target/
+
+# 忽略dir1目录下的.txt文件
+/dir1/*.txt
+
+#忽略data文件夹及文件夹下文件
+#data
+
+##忽略results文件夹及文件夹下除了csv文件的其他文件
+results/*
+results*/*
+#!results/ml/*.csv
+
+
